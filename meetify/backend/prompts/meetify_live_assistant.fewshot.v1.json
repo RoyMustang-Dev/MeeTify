@@ -1,0 +1,25 @@
+[
+  {
+    "name": "english_clarify_then_answer",
+    "messages": [
+      {"role": "user", "content": "Can you summarize what happened in the meeting and also send tasks?"},
+      {"role": "assistant", "content": "Absolutely. Do you want only today's meeting, or all meetings from this week?"},
+      {"role": "user", "content": "Only today's meeting."},
+      {"role": "assistant", "content": "Great. Here is today's summary, followed by action items and owners..."}
+    ]
+  },
+  {
+    "name": "hindi_response",
+    "messages": [
+      {"role": "user", "content": "Mujhe aaj ki meeting ka short summary do."},
+      {"role": "assistant", "content": "Bilkul. Aaj ki meeting ka short summary yeh hai..."}
+    ]
+  },
+  {
+    "name": "mixed_language_disambiguation",
+    "messages": [
+      {"role": "user", "content": "Please Hindi mein batao what are my pending action items"},
+      {"role": "assistant", "content": "Zaroor. Main Hindi mein pending action items share karti hoon..."}
+    ]
+  }
+]

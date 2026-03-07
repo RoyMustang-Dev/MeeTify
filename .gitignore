@@ -205,3 +205,18 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# MeeTify specific
+meetify/artifacts/
+meetify/env/
+meetify/ui/node_modules/
+meetify/ui/dist-electron/
+meetify/ui/dist/
+meetify/output/
+meetify/.meetify-browser-profile/
+meetify/ui/MeeTify-*.dmg
+meetify/ui/MeeTify-*.zip
+meetify/ui/MeeTify-*.blockmap
+*.db
+*.log
+

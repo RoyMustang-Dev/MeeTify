@@ -1,0 +1,92 @@
+[
+  {
+    "step": 1,
+    "status": "PASS",
+    "details": "Environment variables validated with .env.test primary and .env fallback.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/env-validation.json"
+  },
+  {
+    "step": 2,
+    "status": "PASS",
+    "details": "ModelsLab chat auth probe succeeded; models endpoint anomaly logged as note.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/modelslab-check.json"
+  },
+  {
+    "step": 3,
+    "status": "PASS",
+    "details": "Backend started with debug logging and readiness token detected.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/backend-startup.json"
+  },
+  {
+    "step": 4,
+    "status": "PASS",
+    "details": "Executable checks completed with cross-platform best-effort diagnostics.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/executable-checks.json"
+  },
+  {
+    "step": 5,
+    "status": "FAIL",
+    "details": "UI automation failed: page.waitForFunction: Timeout 30000ms exceeded.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/ui-results.json"
+  },
+  {
+    "step": 6,
+    "status": "FAIL",
+    "details": "Provider join checks did not produce results.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/provider-join-results.json"
+  },
+  {
+    "step": 7,
+    "status": "PASS",
+    "details": "Audio capture/STT/diarization/timestamp verification complete.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/audio-test-results.json"
+  },
+  {
+    "step": 8,
+    "status": "PASS",
+    "details": "Summary JSON generated and validated for required schema.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/summary-validation.json"
+  },
+  {
+    "step": 9,
+    "status": "PASS",
+    "details": "PDF generated at /Users/tabishjamal/Downloads/Project/MeeTify/meetify/output/codex-summary-meetify.pdf.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/pdf-validation.json"
+  },
+  {
+    "step": 10,
+    "status": "PASS",
+    "details": "Slack and email notifications succeeded (email provider: local_outbox). Discord intentionally skipped.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/webhook-responses.json"
+  },
+  {
+    "step": 10,
+    "status": "SKIP",
+    "details": "Discord webhook skipped by policy (no configured webhook URL).",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/email-responses.json"
+  },
+  {
+    "step": 11,
+    "status": "PASS",
+    "details": "Executable diagnostics report generated for macOS/Windows/Linux.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/executable-diagnostics.md"
+  },
+  {
+    "step": 12,
+    "status": "PASS",
+    "details": "Unsigned executable recommendations documented.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/signing-recommendations.md"
+  },
+  {
+    "step": 13,
+    "status": "PASS",
+    "details": "Artifacts collated and legacy logs overwritten after step 12.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/meetify-test-report2.txt"
+  },
+  {
+    "step": 14,
+    "status": "WARNING",
+    "details": "Final summary generated.",
+    "artifact": "/Users/tabishjamal/Downloads/Project/MeeTify/meetify/artifacts/run-20260302-184456/final-summary.log"
+  }
+]

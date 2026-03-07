@@ -1,0 +1,20 @@
+{
+  "name": "meetify",
+  "version": "1.0.0",
+  "description": "Enterprize grade meeting notes taker, summarizer with proper \"Minutes-of-Meeting\" &amp; sends automatic notifications over to Slack, Discord, &amp; Email according to the configs available.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RoyMustang-Dev/MeeTify.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RoyMustang-Dev/MeeTify/issues"
+  },
+  "homepage": "https://github.com/RoyMustang-Dev/MeeTify#readme"
+}
